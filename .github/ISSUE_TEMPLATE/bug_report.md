@@ -23,7 +23,7 @@ assignees: ''
 ## 스크린샷
 > 버그 발생 화면을 스크린샷으로 남겨주세요.
 
-##개발 환경
+## 개발 환경
 **Desktop (please complete the following information):**
  - OS: [e.g. iOS]
  - Browser [e.g. chrome, safari]
